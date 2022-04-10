@@ -5,11 +5,13 @@
 ### 1.2 Kotlin Basic
 * 기간 : 22.04.10 ~ 22.06.05 (8주)
 * 학습 커리큘럼 참고(4/12 00:00 픽스 예정)
+![image](https://user-images.githubusercontent.com/16380977/162625410-240e0547-f852-4232-a623-e3d9dedb55a7.png)
 
 * 커리큘럼 구성에 대한 Reference
 - Java Live Study : https://github.com/whiteship/live-study
 - 코틀린 공식 Doc : https://kotlinlang.org/docs/home.html
 - Jetbrains Academy : https://hyperskill.org/knowledge-map/1646?track=3
+
 
 
 ## 진행 방식
